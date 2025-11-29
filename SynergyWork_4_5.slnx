@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SynergyWork_4_5/SynergyWork_4_5.vcxproj" />
+</Solution>
